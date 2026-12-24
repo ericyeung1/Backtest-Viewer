@@ -1,0 +1,19 @@
+run:
+  strategy: sma_cross
+  market: bybit_perp
+  symbol: BTCUSDT
+  timeframe: 30m
+  initial_cash: 10000
+data:
+  start: "2024-01-01"
+  end: "2024-03-03"
+  oos_split: "2024-02-10"
+parameters:
+  fast_sma: 12
+  slow_sma: 48
+  stop_loss_pct: 1.5
+  take_profit_pct: 2.5
+costs:
+  taker_fee_bps: 6.0
+  slippage_bps: 3.0
+  funding_model: historical_8h

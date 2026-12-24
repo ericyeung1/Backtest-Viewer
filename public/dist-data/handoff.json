@@ -1,0 +1,38 @@
+{
+  "exists": true,
+  "auto": {
+    "status": "OK",
+    "timestamp_utc": "2026-12-24T02:18:44Z",
+    "command": "python -m backtest.cli run --strategy vol_breakout --market bybit_perp --symbol BTCUSDT --tf 30m",
+    "run_id": "20261223_2215_vol_breakout_btc_30m_9c4e21ab",
+    "verdict": "PASS",
+    "headline_metrics": {
+      "OOS Sharpe": "1.84",
+      "OOS Return": "+34.62%",
+      "OOS Max DD": "-8.41%",
+      "Profit Factor": "1.58",
+      "Trades": "142"
+    },
+    "cached_datasets": [
+      "bybit_perp / BTCUSDT 30m (2023-01-01 .. 2024-12-01, 33,600 bars)",
+      "bybit_spot / ETHUSDT 15m (2023-06-01 .. 2024-11-30, 52,512 bars)",
+      "moomoo_us_stock / NVDA 5m (2024-01-02 .. 2024-11-29, 17,940 bars)",
+      "bybit_perp / SOLUSDT 1h (2023-01-01 .. 2024-11-30, 16,776 bars)"
+    ],
+    "raw": "STATUS: OK\nTIMESTAMP_UTC: 2026-12-24T02:18:44Z\nCOMMAND: python -m backtest.cli run --strategy vol_breakout --market bybit_perp --symbol BTCUSDT --tf 30m\nRUN_ID: 20261223_2215_vol_breakout_btc_30m_9c4e21ab\nVERDICT: PASS"
+  },
+  "notes": {
+    "goal": "Validate regime-filtered breakout & mean-reversion candidates that survive 2x transaction cost stress with OOS Sharpe >= 1.2 and max drawdown <= 12% across crypto perps and US equities.",
+    "dead_ends": [
+      "Unfiltered SMA crossover on BTCUSDT 30m bleeds heavily during sideways compression and fails 2x cost stress (-14.8% OOS).",
+      "5m mean reversion on SOLUSDT overtrades funding windows; maker-only limits reduced fill rate below 40%.",
+      "Tight 0.6 ATR trailing stops clipped winners too early on NVDA opening-range breakouts."
+    ],
+    "next_steps": [
+      "Walk-forward test vol_breakout across ETHUSDT and SOLUSDT 30m with identical ATR multiplier (2.2x) to check cross-symbol robustness.",
+      "Add volatility-scaled position sizing cap (max 1.5x leverage) to cut Q2 drawdown on bybit_perp runs.",
+      "Export static snapshot with export_static.py and inspect worst 10 trades on mobile before paper trading."
+    ],
+    "raw": ""
+  }
+}

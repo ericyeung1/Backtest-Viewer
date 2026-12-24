@@ -1,0 +1,84 @@
+{
+  "run_id": "20261224_0218_smoke_btc_30m_0460a6fe",
+  "strategy": "sma_cross",
+  "market": "bybit_perp",
+  "verdict": "FAIL",
+  "fail_reasons": [
+    "oos_sharpe_below_0.5",
+    "oos_pf_below_1.05",
+    "2x_cost_negative"
+  ],
+  "universe": {
+    "symbol": "BTCUSDT",
+    "tf": "30m",
+    "start": "2024-01-01",
+    "end": "2024-03-03",
+    "bars": 3000
+  },
+  "split": {
+    "is_end": "2024-02-10",
+    "oos_start": "2024-02-10"
+  },
+  "metrics_is": {
+    "ret_pct": 6.42,
+    "cagr_pct": 54.1,
+    "sharpe": 0.89,
+    "sortino": 1.18,
+    "max_dd_pct": -11.84,
+    "calmar": 1.42,
+    "pf": 1.18,
+    "trades": 44,
+    "win_rate": 45.45
+  },
+  "metrics_oos": {
+    "ret_pct": -9.79,
+    "cagr_pct": -46.3,
+    "sharpe": -0.62,
+    "sortino": -0.81,
+    "max_dd_pct": -20.35,
+    "calmar": -0.98,
+    "pf": 0.78,
+    "trades": 68,
+    "win_rate": 36.76
+  },
+  "costs_paid_pct": {
+    "fees": 4.82,
+    "slippage": 2.35,
+    "funding": 1.44,
+    "borrow": 0.0
+  },
+  "stress_2x_costs": {
+    "oos_ret_pct": -18.4,
+    "oos_sharpe": -1.24
+  },
+  "yearly_ret_pct": {
+    "2024": -9.79
+  },
+  "worst_3_drawdowns": [
+    {
+      "start": "2024-01-23",
+      "trough": "2024-03-01",
+      "dd_pct": -20.35,
+      "days": 39
+    },
+    {
+      "start": "2024-01-11",
+      "trough": "2024-01-19",
+      "dd_pct": -8.14,
+      "days": 8
+    },
+    {
+      "start": "2024-02-14",
+      "trough": "2024-02-21",
+      "dd_pct": -6.52,
+      "days": 7
+    }
+  ],
+  "notes": "Baseline smoke test (static equity.png only); whipsaws in chop.",
+  "artifacts": {
+    "has_equity_png": true,
+    "has_equity_json": false,
+    "has_trades": true,
+    "has_config": true
+  }
+}

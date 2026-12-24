@@ -1,0 +1,6 @@
+{
+  "name": "Backtest Viewer",
+  "description": "Fast, mobile-first read-only web and PWA viewer for Python trading backtest results, equity curves, drawdowns, and trade logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

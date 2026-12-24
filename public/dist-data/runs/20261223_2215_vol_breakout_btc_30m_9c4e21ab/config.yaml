@@ -1,0 +1,21 @@
+run:
+  strategy: vol_breakout
+  market: bybit_perp
+  symbol: BTCUSDT
+  timeframe: 30m
+  initial_cash: 10000
+data:
+  start: "2023-01-01"
+  end: "2024-11-30"
+  oos_split: "2024-03-15"
+parameters:
+  keltner_len: 20
+  atr_mult: 2.2
+  adx_min: 22
+  stop_atr: 1.8
+  take_profit_r: 2.4
+  max_positions: 1
+costs:
+  taker_fee_bps: 5.5
+  slippage_bps: 2.5
+  funding_model: historical_8h

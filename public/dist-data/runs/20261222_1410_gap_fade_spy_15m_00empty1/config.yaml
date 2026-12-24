@@ -1,0 +1,9 @@
+run:
+  strategy: gap_fade_filter
+  market: moomoo_us_stock
+  symbol: SPY
+  timeframe: 15m
+  initial_cash: 25000
+parameters:
+  min_gap_pct: 4.5
+  max_vix: 18

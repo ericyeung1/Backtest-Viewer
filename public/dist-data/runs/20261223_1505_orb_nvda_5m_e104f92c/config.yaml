@@ -1,0 +1,19 @@
+run:
+  strategy: opening_range_breakout
+  market: moomoo_us_stock
+  symbol: NVDA
+  timeframe: 5m
+  initial_cash: 25000
+data:
+  start: "2024-01-02"
+  end: "2024-11-29"
+  oos_split: "2024-07-15"
+parameters:
+  orb_minutes: 15
+  min_rvol: 1.4
+  stop_atr: 1.2
+  eod_flatten_et: "15:55"
+costs:
+  commission_per_share: 0.005
+  slippage_bps: 3.0
+  short_borrow_apr_pct: 1.2

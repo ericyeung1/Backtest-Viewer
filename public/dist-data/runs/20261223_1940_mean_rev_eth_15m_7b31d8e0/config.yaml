@@ -1,0 +1,19 @@
+run:
+  strategy: mean_rev_rsi
+  market: bybit_spot
+  symbol: ETHUSDT
+  timeframe: 15m
+  initial_cash: 10000
+data:
+  start: "2023-06-01"
+  end: "2024-11-30"
+  oos_split: "2024-05-01"
+parameters:
+  rsi_period: 4
+  rsi_entry: 22
+  rsi_exit: 68
+  trend_ema: 200
+  long_only: true
+costs:
+  maker_fee_bps: 4.0
+  slippage_bps: 2.0

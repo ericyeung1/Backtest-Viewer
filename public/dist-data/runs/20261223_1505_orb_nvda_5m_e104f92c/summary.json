@@ -1,0 +1,80 @@
+{
+  "run_id": "20261223_1505_orb_nvda_5m_e104f92c",
+  "strategy": "opening_range_breakout",
+  "market": "moomoo_us_stock",
+  "verdict": "PASS",
+  "fail_reasons": [],
+  "universe": {
+    "symbol": "NVDA",
+    "tf": "5m",
+    "start": "2024-01-02",
+    "end": "2024-11-29",
+    "bars": 17940
+  },
+  "split": {
+    "is_end": "2024-07-15",
+    "oos_start": "2024-07-15"
+  },
+  "metrics_is": {
+    "ret_pct": 31.85,
+    "cagr_pct": 66.2,
+    "sharpe": 1.92,
+    "sortino": 2.86,
+    "max_dd_pct": -7.4,
+    "calmar": 4.95,
+    "pf": 1.61,
+    "trades": 128,
+    "win_rate": 56.25
+  },
+  "metrics_oos": {
+    "ret_pct": 27.4,
+    "cagr_pct": 78.1,
+    "sharpe": 1.61,
+    "sortino": 2.38,
+    "max_dd_pct": -6.92,
+    "calmar": 5.42,
+    "pf": 1.49,
+    "trades": 94,
+    "win_rate": 53.19
+  },
+  "costs_paid_pct": {
+    "fees": 1.12,
+    "slippage": 1.85,
+    "funding": 0.0,
+    "borrow": 0.64
+  },
+  "stress_2x_costs": {
+    "oos_ret_pct": 20.15,
+    "oos_sharpe": 1.19
+  },
+  "yearly_ret_pct": {
+    "2024": 67.97
+  },
+  "worst_3_drawdowns": [
+    {
+      "start": "2024-08-01",
+      "trough": "2024-08-08",
+      "dd_pct": -6.92,
+      "days": 7
+    },
+    {
+      "start": "2024-09-03",
+      "trough": "2024-09-12",
+      "dd_pct": -5.34,
+      "days": 9
+    },
+    {
+      "start": "2024-04-16",
+      "trough": "2024-04-22",
+      "dd_pct": -4.88,
+      "days": 6
+    }
+  ],
+  "notes": "15m ORB with RVOL >= 1.4 filter and EOD flat.",
+  "artifacts": {
+    "has_equity_png": true,
+    "has_equity_json": true,
+    "has_trades": true,
+    "has_config": true
+  }
+}

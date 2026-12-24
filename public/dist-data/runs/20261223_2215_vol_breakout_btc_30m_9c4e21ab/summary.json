@@ -1,0 +1,81 @@
+{
+  "run_id": "20261223_2215_vol_breakout_btc_30m_9c4e21ab",
+  "strategy": "vol_breakout",
+  "market": "bybit_perp",
+  "verdict": "PASS",
+  "fail_reasons": [],
+  "universe": {
+    "symbol": "BTCUSDT",
+    "tf": "30m",
+    "start": "2023-01-01",
+    "end": "2024-11-30",
+    "bars": 33552
+  },
+  "split": {
+    "is_end": "2024-03-15",
+    "oos_start": "2024-03-15"
+  },
+  "metrics_is": {
+    "ret_pct": 48.14,
+    "cagr_pct": 38.22,
+    "sharpe": 2.08,
+    "sortino": 3.12,
+    "max_dd_pct": -9.15,
+    "calmar": 4.18,
+    "pf": 1.69,
+    "trades": 214,
+    "win_rate": 54.67
+  },
+  "metrics_oos": {
+    "ret_pct": 34.62,
+    "cagr_pct": 51.4,
+    "sharpe": 1.84,
+    "sortino": 2.74,
+    "max_dd_pct": -8.41,
+    "calmar": 6.11,
+    "pf": 1.58,
+    "trades": 142,
+    "win_rate": 52.82
+  },
+  "costs_paid_pct": {
+    "fees": 3.42,
+    "slippage": 1.68,
+    "funding": 1.15,
+    "borrow": 0.0
+  },
+  "stress_2x_costs": {
+    "oos_ret_pct": 25.18,
+    "oos_sharpe": 1.37
+  },
+  "yearly_ret_pct": {
+    "2023": 36.84,
+    "2024": 44.12
+  },
+  "worst_3_drawdowns": [
+    {
+      "start": "2024-04-12",
+      "trough": "2024-05-03",
+      "dd_pct": -8.41,
+      "days": 21
+    },
+    {
+      "start": "2024-07-29",
+      "trough": "2024-08-14",
+      "dd_pct": -6.72,
+      "days": 16
+    },
+    {
+      "start": "2023-08-17",
+      "trough": "2023-09-11",
+      "dd_pct": -5.94,
+      "days": 25
+    }
+  ],
+  "notes": "ATR squeeze + ADX regime filter; survives 2x costs cleanly.",
+  "artifacts": {
+    "has_equity_png": true,
+    "has_equity_json": true,
+    "has_trades": true,
+    "has_config": true
+  }
+}

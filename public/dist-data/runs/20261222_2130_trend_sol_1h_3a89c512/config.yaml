@@ -1,0 +1,18 @@
+run:
+  strategy: donchian_trend
+  market: bybit_perp
+  symbol: SOLUSDT
+  timeframe: 1h
+  initial_cash: 10000
+data:
+  start: "2023-01-01"
+  end: "2024-11-30"
+  oos_split: "2024-03-01"
+parameters:
+  entry_channel: 40
+  exit_channel: 20
+  atr_stop: 2.5
+costs:
+  taker_fee_bps: 6.0
+  slippage_bps: 4.5
+  funding_model: historical_8h
